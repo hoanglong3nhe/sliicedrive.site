@@ -1,6 +1,5 @@
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "sliicedrive-site",
+  "name": "ten-worker-tren-cloudflare",
   "main": "worker.js",
-  "compatibility_date": "2026-12-16"
+  "compatibility_date": "2025-01-01"
 }

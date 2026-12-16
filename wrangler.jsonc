@@ -1,5 +1,12 @@
 {
-  "name": "sliicedrive-links",
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wataaaa-com",
   "main": "worker.js",
-  "compatibility_date": "2026-09-03"
+  "compatibility_date": "2026-12-16",
+  "routes": [
+    {
+      "pattern": "wataaaa.com/*",
+      "zone_name": "wataaaa.com"
+    }
+  ]
 }

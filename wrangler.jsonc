@@ -1,5 +1,5 @@
 {
-  "name": "ten-worker-tren-cloudflare",
+  "name": "sliicedrive-site",
   "main": "worker.js",
   "compatibility_date": "2025-01-01"
 }
